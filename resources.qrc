@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>packages/packages_list.txt</file>
+        <file>packages/postgresql/libpq5_18.1-1.pgdg24.04+2_amd64.deb</file>
+        <file>packages/postgresql/postgresql-16_16.11-1.pgdg24.04+1_amd64.deb</file>
+        <file>packages/postgresql/postgresql-client-16_16.11-1.pgdg24.04+1_amd64.deb</file>
+        <file>packages/postgresql/postgresql-common_287.pgdg24.04+1_all.deb</file>
+        <file>packages/slapd/libodbc2_2.3.12-1ubuntu0.24.04.1_amd64.deb</file>
+        <file>packages/slapd/slapd_2.6.7+dfsg-1~exp1ubuntu8.2_amd64.deb</file>
+        <file>packages/postgresql/libjson-perl_4.10000-1_all.deb</file>
+        <file>packages/postgresql/postgresql-client-common_287.pgdg24.04+1_all.deb</file>
+        <file>scripts/install_template.sh</file>
+        <file>icons/arrow_down.png</file>
+        <file>styles/styles.qss</file>
+    </qresource>
+</RCC>
